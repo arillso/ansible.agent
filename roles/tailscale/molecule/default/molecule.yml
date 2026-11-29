@@ -9,7 +9,7 @@ driver:
 
 platforms:
     - name: tailscale-ubuntu2204
-      image: geerlingguy/docker-ubuntu2204-ansible:latest@sha256:0b62a4b88f52218322329c508385fbae01aae5a38c4b38a194580a9190b7097d
+      image: geerlingguy/docker-ubuntu2204-ansible:latest@sha256:263924993500216679043c550ab317b8eefb2c33abb08615d431b87318b55ef5
       command: ""
       volumes:
           - /sys/fs/cgroup:/sys/fs/cgroup:rw
@@ -18,7 +18,7 @@ platforms:
       pre_build_image: true
 
     - name: tailscale-ubuntu2404
-      image: geerlingguy/docker-ubuntu2404-ansible:latest@sha256:01adc699145ab47eb196b5aa7b056af80548502f8bc99e230afcffb6700cac3d
+      image: geerlingguy/docker-ubuntu2404-ansible:latest@sha256:3456f49ebd970200d54912168ef64c10e8c222d67deab1478a303e61b68a83a7
       command: ""
       volumes:
           - /sys/fs/cgroup:/sys/fs/cgroup:rw
@@ -27,7 +27,7 @@ platforms:
       pre_build_image: true
 
     - name: tailscale-debian12
-      image: geerlingguy/docker-debian12-ansible:latest@sha256:74c7e3326b2a35aa4f32c2e943e48a03da8698e2d0c484153bb24110387b285d
+      image: geerlingguy/docker-debian12-ansible:latest@sha256:3c6f29de33ebcb75659cd29c037eaa5840a70a6a93c60ec701c1e8db822076a9
       command: ""
       volumes:
           - /sys/fs/cgroup:/sys/fs/cgroup:rw
