@@ -21,7 +21,7 @@ Out of scope:
 
 - No secrets committed — no credentials, tokens, or keys in
   defaults/vars/templates; see `arillso/.github/AGENTS.md` and the
-  `security-secrets` workflow in `.github/workflows/pull-request.yml`.
+  secret scan in the `All Checks Passed` job of `.github/workflows/pull-request.yml`.
 - `ansible-lint --profile=production` passes
 - yamllint passes
 - Unit tests (pytest) pass for plugins
