@@ -20,8 +20,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `meta/runtime.yml` (`requires_ansible`), in each role's
   `min_ansible_version` and in `requirements.txt`. The controller needs
   Python 3.12 or later. Upgrade ansible-core before updating the collection.
-- The `arillso.system` dependency now requires `>=3.0.0`, the current major
-  release.
+- **BREAKING — `arillso.system` 3.x**: the dependency now requires
+  `>=3.0.0`, the current major release. Installing or upgrading this
+  collection pulls in `arillso.system` 3.x, which changes behaviour in its own
+  roles; check its
+  [3.0.0 release notes](https://github.com/arillso/ansible.system/releases/tag/3.0.0)
+  if you use `arillso.system` directly.
 - **alloy**: the sub-options of `alloy_node_exporter_config` and
   `alloy_journal_config.relabel_rules` document their defaults in
   `meta/argument_specs.yml`. Documentation only, no change in behaviour.
