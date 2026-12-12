@@ -65,7 +65,7 @@ rendered reference with examples is in the
 
 ## Requirements
 
-- ansible-core >= 2.18
+- ansible-core >= 2.20
 - systemd on the target hosts
 - the `arillso.system` collection (installed as a dependency)
 
