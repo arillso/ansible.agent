@@ -13,5 +13,8 @@ skip_list:
     - command-instead-of-module
     - no-handler
     - package-latest
+    # ansible-lint 26.11 only accepts requires_ansible up to >=2.19.0, which is
+    # end of life. Drop this once ansible-lint lists >=2.20.0 as supported.
+    - meta-runtime[unsupported-version]
 
 use_default_rules: true
