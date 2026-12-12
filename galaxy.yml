@@ -56,7 +56,7 @@ tags:
 # L(specifiers,https://python-semanticversion.readthedocs.io/en/latest/#requirement-specification). Multiple version
 # range specifiers can be set and are separated by ','
 dependencies:
-    arillso.system: ">=0.0.36"
+    arillso.system: ">=3.0.0"
 
 # The URL of the originating SCM repository
 repository: https://github.com/arillso/ansible.agent
