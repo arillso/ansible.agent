@@ -28,7 +28,7 @@ driver:
 platforms:
     # Single VM hosting all three roles together (per Notion card A8).
     - name: multi-role-ubuntu2404
-      image: geerlingguy/docker-ubuntu2404-ansible:latest@sha256:8de35547f579463b406ebd4bbac9e06d30d6fe5adb44c529582a71f854d639a1
+      image: geerlingguy/docker-ubuntu2404-ansible:latest@sha256:178626f57e1bb38adcf5c16f86c2c6cc48ad104defdac2d1b1fdd2d0fc09e80d
       command: ""
       volumes:
           - /sys/fs/cgroup:/sys/fs/cgroup:rw
