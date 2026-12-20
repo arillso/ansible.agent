@@ -10,6 +10,14 @@
             "description": "Flagged as abandoned by release inactivity, not deprecated. Still in use and without an equivalent replacement: molecule-qemu drives the alloy scenarios, which need a real VM because alloy must run as a stable systemd service, unreliable under the docker driver, and molecule-plugins ships no qemu driver.",
             "matchPackageNames": ["molecule-qemu"],
             "enabled": false
+        },
+        {
+            "description": "The alloy role installs from Grafana's apt repository, which publishes later than the GitHub release. Tracking github-releases proposed 1.23.0 before apt carried it, so the pin follows the apt repository instead.",
+            "matchDatasources": ["deb"],
+            "matchPackageNames": ["alloy"],
+            "registryUrls": [
+                "https://apt.grafana.com?suite=stable&components=main&binaryArch=amd64"
+            ]
         }
     ],
     "customManagers": [
