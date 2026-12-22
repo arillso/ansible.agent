@@ -60,8 +60,8 @@ argument_specs:
             tailscale_version:
                 type: "str"
                 required: false
-                # renovate: datasource=github-releases depName=tailscale/tailscale extractVersion=^v(?<version>.*)$
-                default: "1.106.5"
+                # renovate: datasource=deb depName=tailscale
+                default: "1.106.6"
                 description: "Version of the Tailscale package to pin on apt and dnf hosts. Every run moves the host to exactly this version, downgrades included. An empty string installs whatever the repository offers and leaves later upgrades to the host."
 
             tailscale_package_only:
