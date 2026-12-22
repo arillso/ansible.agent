@@ -18,6 +18,14 @@
             "registryUrls": [
                 "https://apt.grafana.com?suite=stable&components=main&binaryArch=amd64"
             ]
+        },
+        {
+            "description": "The tailscale role installs from Tailscale's apt repository, which does not carry every GitHub release. Tracking github-releases proposed 1.106.7, which apt never published, so the pin follows the apt repository instead.",
+            "matchDatasources": ["deb"],
+            "matchPackageNames": ["tailscale"],
+            "registryUrls": [
+                "https://pkgs.tailscale.com/stable/debian?suite=bookworm&components=main&binaryArch=amd64"
+            ]
         }
     ],
     "customManagers": [
